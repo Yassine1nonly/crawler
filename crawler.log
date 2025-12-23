@@ -1,0 +1,33 @@
+2025-12-16 10:17:52,364 - INFO - ✓ Database indexes created
+2025-12-16 10:17:52,365 - INFO - ✓ Connected to MongoDB: webcrawler_lab
+2025-12-16 10:17:52,373 - INFO - Scheduler started
+2025-12-16 10:17:52,374 - INFO - ✓ Scheduler started
+2025-12-16 10:17:52,375 - INFO - ✓ Loaded 0 active sources
+2025-12-16 10:19:01,240 - INFO - ✓ Added source: Hespress news (https://www.hespress.com/)
+2025-12-16 10:19:01,240 - INFO - Added job "Crawl Hespress news" to job store "default"
+2025-12-16 10:19:01,241 - INFO - ✓ Scheduled Hespress news every 3600 seconds
+2025-12-16 10:19:34,316 - INFO - 🕷️  Starting crawl: https://www.hespress.com/
+2025-12-16 10:19:41,841 - INFO - ✓ Crawl complete: https://www.hespress.com/ (20 pages)
+2025-12-16 11:07:00,295 - INFO - Scheduler has been shut down
+2025-12-16 11:07:00,296 - INFO - ✓ Scheduler stopped
+2025-12-23 10:08:18,831 - INFO - ✓ Database indexes created
+2025-12-23 10:08:18,831 - INFO - ✓ Connected to MongoDB: webcrawler_lab
+2025-12-23 10:08:18,847 - INFO - Scheduler started
+2025-12-23 10:08:18,847 - INFO - ✓ Scheduler started
+2025-12-23 10:08:18,850 - INFO - ✓ Loaded 0 active sources
+2025-12-23 10:10:11,027 - INFO - ✓ Added source: hespress (https://www.hespress.com/)
+2025-12-23 10:10:11,027 - INFO - Added job "Crawl hespress" to job store "default"
+2025-12-23 10:10:11,028 - INFO - ✓ Scheduled hespress every 3600 seconds
+2025-12-23 10:10:57,357 - INFO - 🕷️  Starting crawl: https://www.hespress.com/
+2025-12-23 10:11:10,346 - INFO - ✓ Crawl complete: https://www.hespress.com/ (20 pages)
+2025-12-23 10:16:56,458 - INFO - Scheduler has been shut down
+2025-12-23 10:16:56,458 - INFO - ✓ Scheduler stopped
+2025-12-23 10:23:38,258 - INFO - ✓ Database indexes created
+2025-12-23 10:23:38,258 - INFO - ✓ Connected to MongoDB: webcrawler_lab
+2025-12-23 10:23:38,261 - INFO - Scheduler started
+2025-12-23 10:23:38,262 - INFO - ✓ Scheduler started
+2025-12-23 10:23:38,263 - INFO - Added job "Crawl hespress" to job store "default"
+2025-12-23 10:23:38,263 - INFO - ✓ Scheduled hespress every 3600 seconds
+2025-12-23 10:23:38,263 - INFO - ✓ Loaded 1 active sources
+2025-12-23 10:23:42,567 - INFO - Scheduler has been shut down
+2025-12-23 10:23:42,567 - INFO - ✓ Scheduler stopped
